@@ -1,0 +1,64 @@
+{
+    "feed": {
+        "author": {
+            "name": {
+                "label": "iTunes Store"
+            },
+            "uri": {
+                "label": "http://www.apple.com/uk/itunes/"
+            }
+        },
+        "entry": [
+            {
+                "author": {
+                    "uri": {
+                        "label": "https://itunes.apple.com/gb/reviews/id1413855597"
+                    },
+                    "name": {
+                        "label": "VedantJM"
+                    },
+                    "label": ""
+                },
+                "updated": {
+                    "label": "2022-05-31T14:20:49-07:00"
+                },
+                "im:rating": {
+                    "label": "5"
+                },
+                "im:version": {
+                    "label": "2.38"
+                },
+                "id": {
+                    "label": "8727815893"
+                },
+                "title": {
+                    "label": "Brilliant"
+                },
+                "content": {
+                    "label": "Adonissss",
+                    "attributes": {
+                        "type": "text"
+                    }
+                },
+                "link": {
+                    "attributes": {
+                        "rel": "related",
+                        "href": "https://itunes.apple.com/gb/review?id=1500780518&type=Purple%20Software"
+                    }
+                },
+                "im:voteSum": {
+                    "label": "0"
+                },
+                "im:contentType": {
+                    "attributes": {
+                        "term": "Application",
+                        "label": "Application"
+                    }
+                },
+                "im:voteCount": {
+                    "label": "0"
+                }
+            }
+        }
+    }
+}
